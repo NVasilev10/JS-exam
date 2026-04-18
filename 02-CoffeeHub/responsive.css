@@ -1,0 +1,154 @@
+/* ======================
+TABLET
+====================== */
+
+@media (max-width:900px){
+
+/* HERO */
+
+.home-hero{
+flex-direction:column;
+text-align:center;
+}
+
+.home-hero-text-container{
+width:100%;
+margin-left:0;
+}
+
+.home-image1{
+width:80%;
+height:auto;
+margin-top:20px;
+}
+
+
+/* FEATURES */
+
+.home-features{
+height:auto;
+}
+
+.home-cards-container{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.home-feature-card,
+.home-feature-card1,
+.home-feature-card2{
+width:45%;
+margin-bottom:30px;
+}
+
+.home-image2,
+.home-image3,
+.home-image4{
+width:100%;
+height:auto;
+}
+
+
+/* STATS */
+
+.home-stats{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:40px;
+margin-top:60px;
+}
+
+.home-stat,
+.home-stat1,
+.home-stat2,
+.home-stat3{
+width:200px;
+text-align:center;
+}
+
+
+/* LAST SECTION */
+
+.home-content{
+flex-direction:column;
+text-align:center;
+}
+
+.home-container09,
+.home-container10{
+width:100%;
+}
+
+.home-image5{
+width:80%;
+margin-top:20px;
+}
+
+}
+
+
+
+/* ======================
+MOBILE
+====================== */
+
+@media (max-width:600px){
+
+/* HERO */
+
+.home-hero{
+flex-direction:column;
+text-align:center;
+}
+
+.home-image1{
+width:100%;
+}
+
+
+/* FEATURES */
+
+.home-cards-container{
+flex-direction:column;
+align-items:center;
+}
+
+.home-feature-card,
+.home-feature-card1,
+.home-feature-card2{
+width:100%;
+}
+
+
+/* STATS */
+
+.home-stats{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:40px;
+margin-top:60px;
+}
+
+.home-stat,
+.home-stat1,
+.home-stat2,
+.home-stat3{
+width:100%;
+text-align:center;
+}
+
+
+/* LAST SECTION */
+
+.home-content{
+flex-direction:column;
+align-items:center;
+}
+
+.home-image5{
+width:100%;
+}
+
+}
